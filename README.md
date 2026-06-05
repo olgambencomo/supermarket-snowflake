@@ -11,7 +11,7 @@
 
 ## Project Overview
 
-This project demonstrates a full analytics lifecycle — from raw data ingestion and warehouse design in Snowflake to advanced SQL analytics and Python visualizations — using real supermarket transaction data.
+This project demonstrates a full analytics lifecycle, from raw data ingestion and warehouse design in Snowflake to advanced SQL analytics and Python visualizations, using real supermarket transaction data.
 
 ### Dataset
 - **Source**: [Kaggle — Supermarket Sales Data](https://www.kaggle.com/datasets/yapwh1208/supermarket-sales-data)
@@ -140,14 +140,14 @@ supermarket-snowflake/
 ### Monthly Revenue Trend
 ![Monthly Revenue Trend](notebooks/images/monthly_revenue_trend.png)
 
-Revenue peaks every **January** due to the Chinese New Year effect, with the highest month reaching ~¥175K in January 2021. **September and November** show consistent dips every year. Volume in kg grew significantly in 2022–2023 while revenue stayed relatively flat, suggesting price compression in later years.
+Revenue peaks every January due to the Chinese New Year effect, with the highest month reaching ¥175K in January 2021. **September and November** show consistent dips every year. Volume in kg grew significantly in 2022–2023 while revenue stayed relatively flat, suggesting price compression in later years.
 
 ---
 
 ### Revenue by Category
 ![Revenue by Category](notebooks/images/revenue_bycategory.png)
 
-**Flower/Leaf Vegetables** leads in total revenue driven by high volume, but has the lowest average price per kg (~¥6). **Edible Mushroom** commands the highest price (~¥12/kg), making it the margin leader despite lower volume.
+**Flower/Leaf Vegetables** leads in total revenue driven by high volume, but has the lowest average price per kg (¥6). **Edible Mushroom** commands the highest price (¥12/kg), making it the margin leader despite lower volume.
 
 ---
 
@@ -161,7 +161,7 @@ Revenue peaks every **January** due to the Chinese New Year effect, with the hig
 ### ABC Classification — Pareto Analysis
 ![ABC Chart](notebooks/images/abc_chart.png)
 
-Only **28 products (11% of the catalog)** generate **69% of total revenue** (Class A). The bottom 183 products (74% of SKUs) contribute only 10% of revenue — a classic Pareto distribution with significant long-tail inventory.
+Only **28 products (11% of the catalog)** generate **69% of total revenue** (Class A). The bottom 183 products (74% of SKUs) contribute only 10% of revenue, a classic Pareto distribution with significant long-tail inventory.
 
 ---
 
@@ -169,10 +169,10 @@ Only **28 products (11% of the catalog)** generate **69% of total revenue** (Cla
 ![Product Clustering](notebooks/images/product_clustering.png)
 
 K-Means clustering (k=4) reveals four distinct product profiles:
-- **Star Products** (orange): medium price ¥5–20/kg, very high volume — the revenue backbone
+- **Star Products** (orange): medium price ¥5–20/kg, very high volume, the revenue backbone
 - **Low Price / High Volume** (green): affordable staples with high turnover
 - **High Price / Low Volume** (blue): specialty items with lower demand
-- **Niche Products** (pink): premium pricing up to ¥105/kg but near-zero volume — candidates for SKU rationalization
+- **Niche Products** (pink): premium pricing up to ¥105/kg but near-zero volume, candidates for SKU rationalization
 
 ---
 
@@ -184,7 +184,7 @@ K-Means clustering (k=4) reveals four distinct product profiles:
 - **January** consistently peaks in revenue (Chinese New Year effect)
 - **September and November** show negative growth every year (seasonal dip)
 - Only **28 products (11% of catalog)** generate 69% of total revenue (Pareto principle)
-- **Niche products** priced above ¥40/kg have near-zero volume — candidates for removal
+- **Niche products** priced above ¥40/kg have near-zero volume, candidates for removal
 
 
 ---
