@@ -5,7 +5,6 @@
 [![Snowflake](https://img.shields.io/badge/Snowflake-SQL-29B5E8?logo=snowflake&logoColor=white)](https://www.snowflake.com/)
 [![Python](https://img.shields.io/badge/Python-3.10+-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![Dataset](https://img.shields.io/badge/Dataset-Kaggle-20BEFF?logo=kaggle&logoColor=white)](https://www.kaggle.com/datasets/yapwh1208/supermarket-sales-data)
-[![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
 ---
 
@@ -97,7 +96,7 @@ supermarket-snowflake/
 - Snowflake Web UI (Snowsight)
 - Python 3.10+ with the following libraries:
   ```bash
-  pip install snowflake-connector-python pandas matplotlib seaborn prophet scikit-learn python-dotenv
+  pip install snowflake-connector-python pandas matplotlib seaborn scikit-learn python-dotenv
   ```
 - The 4 CSV files from Kaggle
 
@@ -140,14 +139,14 @@ supermarket-snowflake/
 ### Monthly Revenue Trend
 ![Monthly Revenue Trend](notebooks/images/monthly_revenue_trend.png)
 
-Revenue peaks every January due to the Chinese New Year effect, with the highest month reaching ¥175K in January 2021. **September and November** show consistent dips every year. Volume in kg grew significantly in 2022–2023 while revenue stayed relatively flat, suggesting price compression in later years.
+The highest month was **February 2021** (~¥179K), coinciding with Chinese New Year. Strong peaks also appear in January 2022 and January 2023. **September and November** show consistent dips every year. Volume in kg grew significantly in 2022–2023 while revenue stayed relatively flat, suggesting lower average prices per kg.
 
 ---
 
 ### Revenue by Category
 ![Revenue by Category](notebooks/images/revenue_bycategory.png)
 
-**Flower/Leaf Vegetables** leads in total revenue driven by high volume, but has the lowest average price per kg (¥6). **Edible Mushroom** commands the highest price (¥12/kg), making it the margin leader despite lower volume.
+**Flower/Leaf Vegetables** leads in total revenue driven by high volume, but has the lowest average price per kg (¥6). **Edible Mushroom** commands the highest price (¥12/kg).
 
 ---
 
@@ -171,7 +170,7 @@ Only **28 products (11% of the catalog)** generate **69% of total revenue** (Cla
 K-Means clustering (k=4) reveals four distinct product profiles:
 - **Star Products** (orange): medium price ¥5–20/kg, very high volume, the revenue backbone
 - **Low Price / High Volume** (green): affordable staples with high turnover
-- **High Price / Low Volume** (blue): specialty items with lower demand
+- **Low Volume** (blue): the largest group, mostly low to medium priced items with low sales volume
 - **Niche Products** (pink): premium pricing up to ¥105/kg but near-zero volume, candidates for SKU rationalization
 
 ---
@@ -181,7 +180,7 @@ K-Means clustering (k=4) reveals four distinct product profiles:
 - **878,042 transactions** over 3 fiscal years (Jul 2020 – Jun 2023)
 - **Flower/Leaf Vegetables** leads in revenue driven by volume; **Edible Mushroom** leads in price per kg
 - **Saturdays and Sundays 10–11am** generate the most transactions
-- **January** consistently peaks in revenue (Chinese New Year effect)
+- **January and February** show strong revenue peaks around Chinese New Year
 - **September and November** show negative growth every year (seasonal dip)
 - Only **28 products (11% of catalog)** generate 69% of total revenue (Pareto principle)
 - **Niche products** priced above ¥40/kg have near-zero volume, candidates for removal
